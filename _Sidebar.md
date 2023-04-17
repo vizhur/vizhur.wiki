@@ -1,4 +1,4 @@
-# My menu
+# Wiki menu
 * [Home][home]
 * [Reference documentation][refdoc]
 
