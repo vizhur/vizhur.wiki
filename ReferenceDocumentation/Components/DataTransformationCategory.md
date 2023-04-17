@@ -1,7 +1,7 @@
 Data Transformation Components
 
-[componentA]: https://github.com/vizhur/vizhur/wiki/Components/componentA
-[componentB]: https://github.com/vizhur/vizhur/wiki/Components/componentB
+[componentA]: https://github.com/vizhur/vizhur/wiki/componentA
+[componentB]: https://github.com/vizhur/vizhur/wiki/componentB
 
 ***
 * [ComponentA][componentA]

@@ -7,13 +7,13 @@ What are the components? Who knows...
 * [Data Transformation][datatransform]
 * [Cool stuff][coolstuff]
 
-[datatransform]: https://github.com/vizhur/vizhur/wiki/Components/DataTransformationCategory
-[coolstuff]: https://github.com/vizhur/vizhur/wiki/Components/CoolStuffCategory
+[datatransform]: https://github.com/vizhur/vizhur/wiki/DataTransformationCategory
+[coolstuff]: https://github.com/vizhur/vizhur/wiki/CoolStuffCategory
 
 ## Glossary
 
-[componentA]: https://github.com/vizhur/vizhur/wiki/Components/componentA
-[componentB]: https://github.com/vizhur/vizhur/wiki/Components/componentB
+[componentA]: https://github.com/vizhur/vizhur/wiki/componentA
+[componentB]: https://github.com/vizhur/vizhur/wiki/componentB
 
 ***
 * [ComponentA][componentA]

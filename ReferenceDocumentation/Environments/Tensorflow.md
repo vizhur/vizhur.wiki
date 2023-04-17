@@ -1,6 +1,6 @@
 Tensorflow environments
 
-[tensorflow20]: https://github.com/vizhur/vizhur/wiki/Environments/tensorflow-2.0
+[tensorflow20]: https://github.com/vizhur/vizhur/wiki/tensorflow-2.0
 
 ***
 * [Tensorflow 2.0][tensorflow20]
