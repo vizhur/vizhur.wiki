@@ -14,6 +14,7 @@ What are the components? Who knows...
 
 [componentA]: https://github.com/vizhur/vizhur/wiki/componentA
 [componentB]: https://github.com/vizhur/vizhur/wiki/componentB
+[componentC]: https://github.com/vizhur/vizhur/wiki/componentC
 
 ***
 * [ComponentA][componentA]
@@ -23,5 +24,10 @@ What are the components? Who knows...
 
 ***
 * [ComponentB][componentB]
+
+    This is a not a cool component but it placed in the top alphabetically anyway
+
+***
+* [ComponentC][componentC]
 
     This is a not a cool component but it placed in the top alphabetically anyway
