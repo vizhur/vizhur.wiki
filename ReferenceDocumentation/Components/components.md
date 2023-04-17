@@ -28,6 +28,7 @@ What are the components? Who knows...
     This is a not a cool component but it placed in the top alphabetically anyway
 
 ***
+
 * [ComponentC][componentC]
 
-    This is a not a cool component but it placed in the top alphabetically anyway
+    This is a not that good component
