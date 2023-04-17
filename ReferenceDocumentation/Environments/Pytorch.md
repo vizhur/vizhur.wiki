@@ -1,7 +1,7 @@
 Pytorch environments
 
-[pytorch20]: https://github.com/vizhur/vizhur/wiki/Environments/pytorch-2.0.md
-[pytorch113]: ./pytorch-1.13.md
+[pytorch20]: https://github.com/vizhur/vizhur/wiki/Environments/pytorch-2.0
+[pytorch113]: https://github.com/vizhur/vizhur/wiki/Environmentspytorch-1.13
 
 ***
 * [Pytorch 1.13][pytorch113]
