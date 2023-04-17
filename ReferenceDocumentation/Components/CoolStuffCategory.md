@@ -1,7 +1,7 @@
 Cool Stuff Components
 
-[componentA]: ./componentA.md
-[componentC]: ./componentC.md
+[componentA]: https://github.com/vizhur/vizhur/wiki/Components/componentA.md
+[componentC]: https://github.com/vizhur/vizhur/wiki/Components/componentC.md
 
 ***
 * [ComponentA][componentA]

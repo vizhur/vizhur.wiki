@@ -9,5 +9,5 @@ Select asset documentation you are interested in
 * [Components][components]
 * [Environments][environments]
 
-[components]: /Components/components.md
-[environments]: /Environments/environments.md
+[components]: https://github.com/vizhur/vizhur/wiki/Components/components.md
+[environments]: https://github.com/vizhur/vizhur/wiki/Environments/environments.md

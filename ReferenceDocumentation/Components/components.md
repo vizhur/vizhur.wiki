@@ -7,13 +7,13 @@ What are the components? Who knows...
 * [Data Transformation][datatransform]
 * [Cool stuff][coolstuff]
 
-[datatransform]: ./DataTransformationCategory.md
-[coolstuff]: ./CoolStuffCategory.md
+[datatransform]: https://github.com/vizhur/vizhur/wiki/Components/DataTransformationCategory.md
+[coolstuff]: https://github.com/vizhur/vizhur/wiki/Components/CoolStuffCategory.md
 
 ## Glossary
 
-[componentA]: ./componentA.md
-[componentB]: ./componentB.md
+[componentA]: https://github.com/vizhur/vizhur/wiki/Components/componentA.md
+[componentB]: https://github.com/vizhur/vizhur/wiki/Components/componentB.md
 
 ***
 * [ComponentA][componentA]
@@ -22,6 +22,6 @@ What are the components? Who knows...
 
 
 ***
-* [ComponentB](#/componentB.md)
+* [ComponentB][componentB]
 
     This is a not a cool component but it placed in the top alphabetically anyway

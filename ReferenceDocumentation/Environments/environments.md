@@ -7,14 +7,14 @@ Curated environments are pre-created environments that Azure Machine Learning ma
 * [Pytorch][pytorch]
 * [Tensorflow][tensorflow]
 
-[pytorch]: ./Pytorch.md
-[tensorflow]: ./Tensorflow.md
+[pytorch]: https://github.com/vizhur/vizhur/wiki/Environments/Pytorch.md
+[tensorflow]: https://github.com/vizhur/vizhur/wiki/Environments/Tensorflow.md
 
 ## Glossary
 
-[pytorch20]: ./pytorch-2.0.md
-[pytorch113]: ./pytorch-1.13.md
-[tensorflow20]: ./tensorflow-2.0.md
+[pytorch20]: https://github.com/vizhur/vizhur/wiki/Environments/pytorch-2.0.md
+[pytorch113]: https://github.com/vizhur/vizhur/wiki/Environments/pytorch-1.13.md
+[tensorflow20]: https://github.com/vizhur/vizhur/wiki/Environments/tensorflow-2.0.md
 
 ***
 * [Pytorch 1.13][pytorch113]
