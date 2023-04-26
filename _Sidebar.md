@@ -3,4 +3,4 @@
 * [Reference documentation][refdoc]
 
 [home]: https://github.com/vizhur/vizhur/wiki/Home
-[refdoc]: https://github.com/vizhur/vizhur/wiki/reference-documentation
+[refdoc]: https://github.com/vizhur/vizhur/wiki/automl_classification
