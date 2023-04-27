@@ -8,6 +8,8 @@ Select asset documentation you are interested in
 
 * [Components][components]
 * [Environments][environments]
+* [Models][models]
 
 [components]: https://github.com/vizhur/vizhur/wiki/components
 [environments]: https://github.com/vizhur/vizhur/wiki/environments
+[models]: https://github.com/vizhur/vizhur/wiki/models
