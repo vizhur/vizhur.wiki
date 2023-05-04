@@ -8,7 +8,7 @@
 
 **Version**: 4
 
-#### Docker Context
+### Docker Context
 
 #### Dockerfile
 
