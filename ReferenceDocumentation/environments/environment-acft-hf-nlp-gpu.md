@@ -8,19 +8,26 @@
 
 **Version**: 4
 
-### YAML Syntax 
+#### Docker Context
 
-## Inputs 
+#### Dockerfile
 
-## Outputs 
+```dockerfile
+FROM python
+RUN boo
+CDM "dah"
+```
 
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
-
+#### conda_dependencies.yml
+```yml
+name: boo
+channels:
+- conda-forge
+- anaconda
+dependencies:
+- python
+- pip
+  pip:
+  - foo
+  - bar
+```
