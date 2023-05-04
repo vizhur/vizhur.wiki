@@ -15,7 +15,7 @@
 ```dockerfile
 FROM python
 RUN boo
-CDM "dah"
+CMD "dah"
 ```
 
 #### conda_dependencies.yml
